@@ -254,7 +254,7 @@
         // T.ex. Layher Standard LW 3.00 m med och utan tapp: katalogens beskrivning skiljer dem åt.
         if (d.visaBeskr) namn.appendChild(el("span", "del-beskr", d.beskr));
         var info = el("small");
-        info.appendChild(document.createTextNode(kgDec(d.kg) + " st · art " + d.art + " · "));
+        info.appendChild(document.createTextNode(kgDec(d.kg) + " st" + (d.art ? " · art " + d.art : "") + " · "));
         var ryms = el("span", "ryms"); info.appendChild(ryms);
         namn.appendChild(info);
         var steg = el("div", "stegare");
