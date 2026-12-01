@@ -1,7 +1,8 @@
 // Vikter ur HAKI Universal monteringsinstruktion (© HAKI AB 2021), komponentförteckningen s. 5–15.
+// Undantag: Trätrall 40-pack (E0100) finns inte i manualen; vikten 400 kg för hela paketet är från Hakis webbshop (1/12 2026).
 // Vikterna står exakt som i manualen (komma eller punkt). Ändra inget här utan att jämföra med manualen.
 // Format: [nyckel, grupp, namn, beskrivning, storlekar[], art.nr[], vikt kg[]]
-window.HAKI_KALLA = "HAKI Universal monteringsinstruktion (HAKI AB 2021), komponentförteckningen s. 5–15";
+window.HAKI_KALLA = "HAKI Universal monteringsinstruktion (HAKI AB 2021), komponentförteckningen s. 5–15, och Hakis webbshop (trätrall 40-pack)";
 window.HAKI_GRUPPER = [
   "Spiror och bottenskruvar",
   "Balkar och tvärslag",
@@ -41,6 +42,7 @@ window.HAKI_BLOCK = [
   ["AL23", 3, "AL plank B=230", "Aluminium", ["770","1050","1250","1655","1964","2500","3050"], ["2158077","2158100","2158120","2158160","2158190","2158250","2158300"], ["4,1","4,9","5,6","6,9","7,8","9,5","11,2"]],
   ["AL20", 3, "AL plank B=200", "Aluminium", ["770","1050","1250","1655","1964","2500","3050"], ["2153079","2153105","2153125","2153165","2153195","2153255","2153305"], ["3,6","4,5","5,0","6,2","7,1","8,7","10,3"]],
   ["STR", 3, "Ståltrall", "Tvärgående, lastklass 6", ["1050x495","1250x495","1655x495"], ["2152107","2152124","2152164"], ["10,8","12,5","15,0"]],
+  ["TT40", 3, "Trätrall 40-pack", "Lastklass 5. Vikten gäller hela paketet (Hakis webbshop, 1/12 2026)", ["1400x490"], ["E0100"], ["400"]],
 
   ["GFL", 4, "Skyddsräcksram GFL", "Med fjäderlås", ["700","770","1050","1250","1550","1655","1964","2050","2500","2550","3050"], ["7052070","7052077","7052106","7052124","7052154","7052164","7052194","7052204","7052254","7052255","7052304"], ["3,8","4,0","4,9","5,7","6,6","7,4","8,1","8,2","9,2","9,3","10,5"]],
   ["GFLH", 4, "Skyddsräcksram GFLH", "Förhöjd, för trätrall", ["700","770","1050","1250","1550","1655","1964","2050","2357","2500","2550","3050"], ["7052071","7052076","7052108","7052125","7052155","7052165","7052195","7052205","7052234","7052250","7052256","7052305"], ["3,9","4,1","5,0","5,8","6,7","7,5","8,2","8,3","9,0","9,3","9,4","11,5"]],
